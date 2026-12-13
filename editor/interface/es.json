@@ -58,6 +58,8 @@
     "gui.connection.unavailable.helpbutton": "Ayuda",
     "gui.controls.go": "Ir",
     "gui.controls.stop": "Detener",
+    "gui.controls.pause": "Pausa",
+    "gui.controls.resume": "Reanudar",
     "gui.controls.debug": "Modo de depuración",
     "gui.controls.step": "Modo paso a paso",
     "gui.controls.skip": "Saltar",

@@ -58,6 +58,8 @@
     "gui.connection.unavailable.helpbutton": "幫助",
     "gui.controls.go": "開始",
     "gui.controls.stop": "停止",
+    "gui.controls.pause": "暫停",
+    "gui.controls.resume": "繼續",
     "gui.crashMessage.label": "哎呀！發生了一些錯誤。",
     "gui.crashMessage.description": "我们很抱歉，但应用程序似乎已崩溃。 此错误已自动报告给 CreatiCode 团队。 请刷新您的页面以重试。",
     "gui.crashMessage.errorNumber": "錯誤已被紀錄，id 為 {errorId}",

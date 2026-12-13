@@ -202,6 +202,8 @@
     "gui.controls.skip": "Pular",
     "gui.controls.step": "Modo Passo a Passo",
     "gui.controls.stop": "Pare",
+    "gui.controls.pause": "Pausar",
+    "gui.controls.resume": "Retomar",
     "gui.costumeLibrary.chooseABackdrop": "Selecionar Cenário",
     "gui.costumeLibrary.chooseACostume": "Escolher Fantasia",
     "gui.costumeLibrary.createABackdropByAI": "Pesquisar ou Gerar um Cenário com IA",

@@ -202,6 +202,8 @@
     "gui.controls.skip": "Pomiń",
     "gui.controls.step": "Tryb krok po kroku",
     "gui.controls.stop": "Zatrzymaj",
+    "gui.controls.pause": "Wstrzymaj",
+    "gui.controls.resume": "Wznów",
     "gui.costumeLibrary.chooseABackdrop": "Wybierz tło",
     "gui.costumeLibrary.chooseACostume": "Wybierz kostium",
     "gui.costumeLibrary.createABackdropByAI": "Wyszukaj lub wygeneruj tło za pomocą AI",

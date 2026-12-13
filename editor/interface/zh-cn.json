@@ -58,6 +58,8 @@
     "gui.connection.unavailable.helpbutton": "帮助",
     "gui.controls.go": "运行",
     "gui.controls.stop": "停止",
+    "gui.controls.pause": "暂停",
+    "gui.controls.resume": "继续",
     "gui.controls.debug": "调试模式",
     "gui.controls.step": "分步模式",
     "gui.controls.skip": "跳过",

@@ -58,6 +58,8 @@
     "gui.connection.unavailable.helpbutton": "ヘルプ",
     "gui.controls.go": "実行",
     "gui.controls.stop": "停止",
+    "gui.controls.pause": "一時停止",
+    "gui.controls.resume": "再開",
     "gui.controls.debug": "デバッグモード",
     "gui.controls.step": "ステップバイステップモード",
     "gui.controls.skip": "スキップ",

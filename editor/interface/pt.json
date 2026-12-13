@@ -53,6 +53,8 @@
     "gui.connection.unavailable.helpbutton": "Ajuda",
     "gui.controls.go": "Executar",
     "gui.controls.stop": "Parar",
+    "gui.controls.pause": "Pausar",
+    "gui.controls.resume": "Retomar",
     "gui.crashMessage.label": "Ops! Algo deu errado.",
     "gui.crashMessage.description": "Lamentamos, mas parece que o Scratch travou. Este erro foi reportado automaticamente à Equipe Scratch.",
     "gui.crashMessage.errorNumber": "Seu erro foi registrado com id {errorId}",
