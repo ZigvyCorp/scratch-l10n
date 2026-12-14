@@ -941,7 +941,7 @@
   "LARGEMODEL": "groß",
   "DATA_SHOWTABLE": "zeige Tabelle %1",
   "DATA_HIDETABLE": "verstecke Tabelle %1",
-  "PASTE_FROM_CLIPBOARD": "Einfügen von Clipboard",
+  "PASTE_FROM_CLIPBOARD": "Aus der Zwischenablage einfügen",
   "ERROR_TEACHER_DISABLE_CHAT_GPT": "Entschuldigung, die {classSetterName} Klasse, die Sie besuchen, hat ChatGPT-Blöcke für Ihr Konto deaktiviert.",
   "DATA_SAVETABLE": "speichere Tabelle %1 auf Server als %2",
   "DATA_LOADTABLE": "lade %1 von Server in Tabelle %2",

@@ -835,7 +835,7 @@
   "P2P_SETVALUE": "đặt giá trị thành %1 tại dòng %2 cột %3 của trang tính %4 trong Google Sheet tại URL %5",
   "P2P_UPLOADSOUNDTOGOOGLEDRIVE": "tải âm thanh %1 lên Google Drive thư mục tại URL %2",
   "P2P_WRITEINTOGOOGLESHEET": "ghi vào Google Sheet: URL %1 tên trang tính %2 ô bắt đầu %3 từ bảng %4",
-  "PASTE_FROM_CLIPBOARD": "Dán từ Clipboard",
+  "PASTE_FROM_CLIPBOARD": "Dán từ bộ nhớ tạm",
   "POLISH_ID": "Tiếng Ba Lan",
   "PORTUGUESE_BR_ID": "Tiếng Bồ Đào Nha (Brazil)",
   "PORTUGUESE_ID": "Tiếng Bồ Đào Nha",
