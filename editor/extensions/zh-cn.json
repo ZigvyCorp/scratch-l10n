@@ -1202,6 +1202,7 @@
   "mp.joinError.other": "无法访问游戏服务器。再试一次。",
   "mp.iAmHost": "我是房主？",
   "mp.hostPlayerNumber": "房主的玩家编号",
+  "mp.networkDelay": "网络延迟毫秒",
   "mp.hostIsAway": "房主暂时离线？",
   "mp.whenSessionEnds": "当会话结束时",
   "mp.whenIBecomeHost": "当我成为房主时",

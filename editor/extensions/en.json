@@ -1158,6 +1158,7 @@
   "mp.joinError.other": "Could not reach the game server. Try again.",
   "mp.iAmHost": "I am the host?",
   "mp.hostPlayerNumber": "host player number",
+  "mp.networkDelay": "network delay ms",
   "mp.hostIsAway": "host is away?",
   "mp.whenSessionEnds": "when session ends",
   "mp.whenIBecomeHost": "when I become host",
