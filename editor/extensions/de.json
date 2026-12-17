@@ -851,6 +851,7 @@
   "d3arvr_d3_setasocclusion": "konvertiere zu transparenter Okklusion",
   "d3arvr_d3_turnonvr": "wechsle zu VR-Kamera",
   "d3physics_d3_setphysicsversion": "Physik-Engine-Version setzen [VERSION]",
+  "ERROR_DEBUG_PHYSICS_SCENE_NOT_ENABLED": "Bitte aktiviere zuerst Physik für die Szene.",
   "d3physics_d3_setscenephysics": "aktiviere Physik für Szene mit Schwerkraft [GRAVITY]",
   "d3physics_d3_updategravity": "aktualisiere Schwerkraft für Szene zu [GRAVITY]",
   "d3physics_d3_updatephysics": "füge [SHAPE] Physikkörper hinzu mit Masse [MASS] Restitution [RESTITUTION]% Reibung [FRICTION]% eingefroren [YESNO] Debug [ISDEBUG] [COLOR]",

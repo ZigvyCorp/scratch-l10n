@@ -395,6 +395,7 @@
   "d3physics_d3_setphysicsspeedtoobj": "設置名為 [NAME] 的物理物體 速度 [SPEED] 朝向 [SPRITE] 中的 [TARGETNAME]",
   "d3physics_d3_setphysicsspeedtowards": "設置名為 [NAME] 的物理物體朝向目標 xyz [X] [Y] [Z] 的速度 [SPEED]",
   "d3physics_d3_setphysicsversion": "設置物理引擎版本 [VERSION]",
+  "ERROR_DEBUG_PHYSICS_SCENE_NOT_ENABLED": "請先為場景啟用物理引擎",
   "d3physics_d3_setphysicsxyspeed": "設置名為 [NAME] 的物理物體在當前面向方向的速度 [SPEED]",
   "d3physics_d3_setscenephysics": "為場景啟用物理引擎 重力 [GRAVITY]",
   "d3physics_d3_touchingphysicsobjectnames": "名為 [NAME] 的物理物體當前接觸的物體的名稱",

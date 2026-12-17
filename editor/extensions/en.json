@@ -851,6 +851,7 @@
   "d3arvr_d3_setasocclusion": "convert to transparent occlusion",
   "d3arvr_d3_turnonvr": "switch to VR camera",
   "d3physics_d3_setphysicsversion": "set physics engine version [VERSION]",
+  "ERROR_DEBUG_PHYSICS_SCENE_NOT_ENABLED": "Please enable physics for the scene first.",
   "d3physics_d3_setscenephysics": "enable physics for scene with gravity [GRAVITY]",
   "d3physics_d3_updategravity": "update gravity for scene to [GRAVITY]",
   "d3physics_d3_updatephysics": "add [SHAPE] physics body with mass [MASS] restitution [RESTITUTION]% friction [FRICTION]% frozen [YESNO] debug [ISDEBUG] [COLOR]",

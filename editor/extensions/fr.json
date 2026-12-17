@@ -732,6 +732,7 @@
   "Exponentiel": "Exponentiel",
   "Aucun": "Aucun",
   "d3physics_d3_setphysicsversion": "définir la version du moteur physique [VERSION]",
+  "ERROR_DEBUG_PHYSICS_SCENE_NOT_ENABLED": "Veuillez d'abord activer la physique pour la scène.",
   "d3physics_d3_setscenephysics": "activer la physique pour la scène avec gravité [GRAVITY]",
   "d3physics_d3_updategravity": "met à jour la gravité de la scène à [GRAVITY]",
   "d3scene_d3_setskybox": "définir le ciel [SKYTYPE]",

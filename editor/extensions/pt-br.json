@@ -528,6 +528,7 @@
   "d3physics_d3_setphysicsspeedtoobj": "defina physics body speed [SPEED] for [NAME] towards object [TARGETNAME] de sprite [SPRITE]",
   "d3physics_d3_setphysicsspeedtowards": "defina physics body speed [SPEED] towards target xyz [X] [Y] [Z] for [NAME]",
   "d3physics_d3_setphysicsversion": "defina physics engine version [VERSION]",
+  "ERROR_DEBUG_PHYSICS_SCENE_NOT_ENABLED": "Por favor, ative física para a cena primeiro.",
   "d3physics_d3_setphysicsxyspeed": "defina physics body speed em facing direction [SPEED] for [NAME]",
   "d3physics_d3_setscenephysics": "enable physics for scene with gravity [GRAVITY]",
   "d3physics_d3_touchingphysicsobjectnames": "nomes of physics bodies em contact for [NAME]",

@@ -897,6 +897,7 @@
   "d3physics_d3_setphysicsspeedtowards": "đặt tốc độ vật thể vật lý [SPEED] hướng về mục tiêu xyz [X] [Y] [Z] cho [NAME]",
   "d3physics_d3_setphysicsxyspeed": "đặt tốc độ vật thể vật lý theo hướng đối diện [SPEED] cho [NAME]",
   "d3physics_d3_setphysicsversion": "đặt phiên bản engine vật lý [VERSION]",
+  "ERROR_DEBUG_PHYSICS_SCENE_NOT_ENABLED": "Vui lòng bật vật lý cho cảnh trước.",
   "d3physics_d3_setscenephysics": "bật vật lý cho cảnh với trọng lực [GRAVITY]",
   "d3physics_d3_touchingphysicsobjectnames": "tên vật thể vật lý tiếp xúc với [NAME]",
   "d3physics_d3_updatecarphysics": "đặt lực động cơ xe [ENGINE] mức phanh [BRAKE] % cho [NAME]",

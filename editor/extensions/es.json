@@ -732,6 +732,7 @@
   "Exponencial": "Exponencial",
   "Ninguno": "Ninguno",
   "d3physics_d3_setphysicsversion": "establecer versión del motor de física [VERSION]",
+  "ERROR_DEBUG_PHYSICS_SCENE_NOT_ENABLED": "Habilite primero la física para la escena.",
   "d3physics_d3_setscenephysics": "habilitar física para escena con gravedad [GRAVITY]",
   "d3physics_d3_updategravity": "actualizar la gravedad de la escena a [GRAVITY]",
   "d3scene_d3_setskybox": "establecer cielo [SKYTYPE]",
