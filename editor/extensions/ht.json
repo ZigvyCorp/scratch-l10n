@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Se sèlman pwofesè klas la ki ka kòmanse yon fèt pou li.",
   "mp.joinError.removed": "Animatè a retire w nan jwèt sa a.",
   "mp.joinError.hostMoved": "Ou te ale, kidonk yon lòt jwè ap kouri jwèt la kounye a.",
+  "mp.joinError.ended": "Jwèt sa a fini.",
   "mp.joinError.otherProject": "Kòd sa a se pou yon pwojè diferan.",
   "mp.joinError.other": "Pa t 'kapab rive jwenn sèvè a jwèt. Eseye ankò.",
   "mp.iAmHost": "Mwen se lame a?",

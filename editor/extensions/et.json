@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Ainult klassijuhataja saab selle eest peo korraldada.",
   "mp.joinError.removed": "Korraldaja eemaldas teid sellest mängust.",
   "mp.joinError.hostMoved": "Olite eemal, seega juhib mängu praegu teine mängija.",
+  "mp.joinError.ended": "See mäng on lõppenud.",
   "mp.joinError.otherProject": "See kood on teise projekti jaoks.",
   "mp.joinError.other": "Mänguserveriga ei õnnestunud ühendust saada. Proovi uuesti.",
   "mp.iAmHost": "Kas ma olen peremees?",

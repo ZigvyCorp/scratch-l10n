@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Par to ballīti var sākt tikai klases audzinātāja.",
   "mp.joinError.removed": "Saimnieks noņēma jūs no šīs spēles.",
   "mp.joinError.hostMoved": "Jūs bijāt prom, tāpēc spēli tagad vada cits spēlētājs.",
+  "mp.joinError.ended": "Šī spēle ir beigusies.",
   "mp.joinError.otherProject": "Šis kods ir paredzēts citam projektam.",
   "mp.joinError.other": "Nevarēja sasniegt spēles serveri. Mēģiniet vēlreiz.",
   "mp.iAmHost": "Es esmu saimnieks?",

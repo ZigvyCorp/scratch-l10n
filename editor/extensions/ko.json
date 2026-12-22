@@ -1159,6 +1159,7 @@
   "mp.joinError.notClassTeacher": "해당 수업의 선생님만이 파티를 시작할 수 있습니다.",
   "mp.joinError.removed": "호스트가 귀하를 이 게임에서 삭제했습니다.",
   "mp.joinError.hostMoved": "귀하가 자리를 비웠기 때문에 지금은 다른 플레이어가 게임을 실행하고 있습니다.",
+  "mp.joinError.ended": "이 게임이 끝났습니다.",
   "mp.joinError.otherProject": "해당 코드는 다른 프로젝트용입니다.",
   "mp.joinError.other": "게임 서버에 연결할 수 없습니다. 다시 시도해 보세요.",
   "mp.iAmHost": "내가 호스트인가요?",

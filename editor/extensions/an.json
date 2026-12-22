@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Nomás o mayestro d’a clase puede empecipiar un chuego.",
   "mp.joinError.removed": "L’anfitrión t’ha feito salir d’o chuego.",
   "mp.joinError.hostMoved": "Yeras desconnectau y unatro chugador ye agora l’anfitrión.",
+  "mp.joinError.ended": "Iste chuego ha rematau.",
   "mp.joinError.otherProject": "Ixe codigo ye d’atro prochecto.",
   "mp.joinError.other": "No s’ha puesto connectar con o servidor de chuego. Torna a intentar-lo.",
   "mp.iAmHost": "soi l’anfitrión?",

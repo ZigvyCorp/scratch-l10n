@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Vakarėlį už tai gali pradėti tik klasės auklėtoja.",
   "mp.joinError.removed": "Šeimininkas pašalino jus iš šio žaidimo.",
   "mp.joinError.hostMoved": "Buvote išvykęs, todėl dabar žaidimą vykdo kitas žaidėjas.",
+  "mp.joinError.ended": "Šis žaidimas baigėsi.",
   "mp.joinError.otherProject": "Šis kodas skirtas kitam projektui.",
   "mp.joinError.other": "Nepavyko pasiekti žaidimo serverio. Bandykite dar kartą.",
   "mp.iAmHost": "Aš esu šeimininkas?",

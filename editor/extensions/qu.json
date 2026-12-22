@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "nisqapi\nChaypaqqa clasepi yachachiqllan fiestata qallarinman.",
   "mp.joinError.removed": "nisqapi\nAnfitrión kay pukllaymanta hurqusurqanki.",
   "mp.joinError.hostMoved": "nisqapi\nKaru karqanki, chaymi huk pukllaq kunan pukllayta purichichkan.",
+  "mp.joinError.ended": "Kay pukllay tukukunña.",
   "mp.joinError.otherProject": "nisqapi\nChay códigoqa hukniray proyectopaqmi.",
   "mp.joinError.other": "nisqapi\nPukllay sirwiqman mana chayayta atirqanchu. Hukmanta kallpachakuy.",
   "mp.iAmHost": "nisqapi\n¿Ñoqaqa anfitrionachu kani?",

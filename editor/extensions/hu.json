@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Csak az osztályfőnök tud bulit indítani érte.",
   "mp.joinError.removed": "A házigazda eltávolított téged ebből a játékból.",
   "mp.joinError.hostMoved": "Ön távol volt, ezért most egy másik játékos irányítja a játékot.",
+  "mp.joinError.ended": "Ez a játék véget ért.",
   "mp.joinError.otherProject": "Ez a kód egy másik projekthez tartozik.",
   "mp.joinError.other": "Nem sikerült elérni a játékszervert. Próbáld újra.",
   "mp.iAmHost": "Én vagyok a házigazda?",

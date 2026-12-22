@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Solo l'insegnante della classe può organizzare una festa per questo.",
   "mp.joinError.removed": "L'host ti ha rimosso da questo gioco.",
   "mp.joinError.hostMoved": "Eri assente, quindi ora il gioco è gestito da un altro giocatore.",
+  "mp.joinError.ended": "Questo gioco è terminato.",
   "mp.joinError.otherProject": "Quel codice è per un progetto diverso.",
   "mp.joinError.other": "Impossibile raggiungere il server di gioco. Riprova.",
   "mp.iAmHost": "Sono l'ospite?",

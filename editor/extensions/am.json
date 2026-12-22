@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "ለእሱ ድግስ ሊጀምር የሚችለው የክፍሉ መምህር ብቻ ነው።",
   "mp.joinError.removed": "አስተናጋጁ ከዚህ ጨዋታ አስወግዶሃል።",
   "mp.joinError.hostMoved": "እርስዎ ስላልነበሩ አሁን ሌላ ተጫዋች ጨዋታውን እየሮጠ ነው።",
+  "mp.joinError.ended": "ይህ ጨዋታ አልቋል።",
   "mp.joinError.otherProject": "ይህ ኮድ ለተለየ ፕሮጀክት ነው።",
   "mp.joinError.other": "የጨዋታ አገልጋይ መድረስ አልተቻለም። እንደገና ይሞክሩ።",
   "mp.iAmHost": "እኔ ነኝ አስተናጋጅ?",

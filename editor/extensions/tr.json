@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Bunun için yalnızca sınıfın öğretmeni parti başlatabilir.",
   "mp.joinError.removed": "Toplantı sahibi sizi bu oyundan çıkardı.",
   "mp.joinError.hostMoved": "Siz uzaktaydınız, dolayısıyla oyunu şu anda başka bir oyuncu yönetiyor.",
+  "mp.joinError.ended": "Bu oyun sona erdi.",
   "mp.joinError.otherProject": "Bu kod farklı bir projeye ait.",
   "mp.joinError.other": "Oyun sunucusuna ulaşılamadı. Tekrar deneyin.",
   "mp.iAmHost": "Ev sahibi ben miyim?",

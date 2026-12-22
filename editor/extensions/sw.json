@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Mwalimu wa darasa pekee ndiye anayeweza kuanzisha karamu kwa ajili yake.",
   "mp.joinError.removed": "Mwenyeji alikuondoa kwenye mchezo huu.",
   "mp.joinError.hostMoved": "Ulikuwa mbali, kwa hivyo mchezaji mwingine anaendesha mchezo sasa.",
+  "mp.joinError.ended": "Mchezo huu umeisha.",
   "mp.joinError.otherProject": "Nambari hiyo ni ya mradi tofauti.",
   "mp.joinError.other": "Haikuweza kufikia seva ya mchezo. Jaribu tena.",
   "mp.iAmHost": "Mimi ndiye mwenyeji?",

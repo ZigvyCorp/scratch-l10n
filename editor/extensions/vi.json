@@ -1176,6 +1176,7 @@
   "mp.joinError.notClassTeacher": "Chỉ có giáo viên của lớp mới có thể tổ chức một bữa tiệc cho nó.",
   "mp.joinError.removed": "Người tổ chức đã loại bạn khỏi trò chơi này.",
   "mp.joinError.hostMoved": "Bạn vừa rời phòng nên người chơi khác đã trở thành chủ phòng.",
+  "mp.joinError.ended": "Trò chơi này đã kết thúc.",
   "mp.joinError.otherProject": "Mã đó dành cho một dự án khác.",
   "mp.joinError.other": "Không thể truy cập máy chủ trò chơi. Hãy thử lại.",
   "mp.iAmHost": "Tôi là chủ nhà à?",

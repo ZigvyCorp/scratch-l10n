@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Bunun üçün yalnız sinif müəllimi şənlik təşkil edə bilər.",
   "mp.joinError.removed": "Ev sahibi sizi bu oyundan kənarlaşdırdı.",
   "mp.joinError.hostMoved": "Siz uzaqda idiniz, buna görə də oyunu başqa oyunçu idarə edir.",
+  "mp.joinError.ended": "Bu oyun bitdi.",
   "mp.joinError.otherProject": "Bu kod fərqli bir layihə üçündür.",
   "mp.joinError.other": "Oyun serverinə daxil olmaq mümkün olmadı. Yenidən cəhd edin.",
   "mp.iAmHost": "mən ev sahibiyəm?",

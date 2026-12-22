@@ -1195,6 +1195,7 @@
   "mp.joinError.notClassTeacher": "クラスの教師だけがパーティーを開始できます。",
   "mp.joinError.removed": "ホストがあなたをこのゲームから削除しました。",
   "mp.joinError.hostMoved": "あなたは離れていたため、現在別のプレイヤーがゲームを実行しています。",
+  "mp.joinError.ended": "このゲームは終了しました。",
   "mp.joinError.otherProject": "そのコードは別のプロジェクト用です。",
   "mp.joinError.other": "ゲームサーバーにアクセスできませんでした。もう一度やり直してください。",
   "mp.iAmHost": "私がホストですか？",

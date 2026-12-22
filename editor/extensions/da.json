@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Det er kun klassens lærer, der kan starte en fest for det.",
   "mp.joinError.removed": "Værten fjernede dig fra dette spil.",
   "mp.joinError.hostMoved": "Du var væk, så en anden spiller kører spillet nu.",
+  "mp.joinError.ended": "Dette spil er slut.",
   "mp.joinError.otherProject": "Den kode er til et andet projekt.",
   "mp.joinError.other": "Kunne ikke nå spilserveren. Prøv igen.",
   "mp.iAmHost": "Jeg er værten?",

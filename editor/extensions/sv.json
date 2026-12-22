@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Bara klassens lärare kan starta en fest för det.",
   "mp.joinError.removed": "Värden tog bort dig från det här spelet.",
   "mp.joinError.hostMoved": "Du var borta, så en annan spelare kör spelet nu.",
+  "mp.joinError.ended": "Det här spelet är slut.",
   "mp.joinError.otherProject": "Den koden är för ett annat projekt.",
   "mp.joinError.other": "Kunde inte nå spelservern. Försök igen.",
   "mp.iAmHost": "Jag är värd?",

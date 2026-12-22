@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "يمكن لمعلم الفصل فقط أن يبدأ حفلة لذلك.",
   "mp.joinError.removed": "قام المضيف بإزالتك من هذه اللعبة.",
   "mp.joinError.hostMoved": "لقد كنت بعيدًا، لذا هناك لاعب آخر يدير اللعبة الآن.",
+  "mp.joinError.ended": "انتهت هذه اللعبة.",
   "mp.joinError.otherProject": "هذا الرمز لمشروع مختلف.",
   "mp.joinError.other": "لا يمكن الوصول إلى خادم اللعبة. حاول ثانية.",
   "mp.iAmHost": "أنا المضيف؟",

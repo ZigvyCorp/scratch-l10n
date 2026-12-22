@@ -1171,6 +1171,7 @@
   "mp.joinError.notClassTeacher": "Only the class's teacher can start a party for it.",
   "mp.joinError.removed": "The host removed you from this game.",
   "mp.joinError.hostMoved": "You were away, so another player is running the game now.",
+  "mp.joinError.ended": "This game has ended.",
   "mp.joinError.otherProject": "That code is for a different project.",
   "mp.joinError.other": "Could not reach the game server. Try again.",
   "mp.iAmHost": "I am the host?",

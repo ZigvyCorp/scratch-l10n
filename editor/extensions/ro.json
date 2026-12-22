@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Doar profesorul clasei poate începe o petrecere pentru ea.",
   "mp.joinError.removed": "Gazda te-a eliminat din acest joc.",
   "mp.joinError.hostMoved": "Ai fost plecat, așa că un alt jucător conduce jocul acum.",
+  "mp.joinError.ended": "Acest joc s-a încheiat.",
   "mp.joinError.otherProject": "Codul este pentru un alt proiect.",
   "mp.joinError.other": "Nu s-a putut accesa serverul de joc. Încearcă din nou.",
   "mp.iAmHost": "Eu sunt gazda?",

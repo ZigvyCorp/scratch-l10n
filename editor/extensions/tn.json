@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Ke morutabana wa tlelase fela yo o ka e simololang moletlo.",
   "mp.joinError.removed": "Moamogedi o go tlositse mo motshamekong ono.",
   "mp.joinError.hostMoved": "O ne o le kgakala, ka jalo motshameki yo mongwe o tsamaisa motshameko jaanong.",
+  "mp.joinError.ended": "Motshameko ono o fedile.",
   "mp.joinError.otherProject": "Khoutu eo ke ya porojeke e e farologaneng.",
   "mp.joinError.other": "Ga e kgone go fitlhelela sefara ya motshameko. Leka gape.",
   "mp.iAmHost": "Ke nna moamogedi?",

@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Ko te kaiako o te karaehe anake ka ahei te timata i tetahi paati mo taua mea.",
   "mp.joinError.removed": "I tangohia koe e te kaihautu i tenei keemu.",
   "mp.joinError.hostMoved": "I tawhiti koe, na tetahi atu kaitakaro kei te whakahaere i te keemu inaianei.",
+  "mp.joinError.ended": "Kua mutu tēnei kēmu.",
   "mp.joinError.otherProject": "Ko taua waehere mo tetahi kaupapa rereke.",
   "mp.joinError.other": "Kāore i taea te toro atu ki te tūmau kēmu. Ngana ano.",
   "mp.iAmHost": "Ko ahau te kaihautu?",

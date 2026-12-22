@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Ngutitshala weklasi kuphela onokuyiqalela itheko.",
   "mp.joinError.removed": "Umamkeli ukususile kulo mdlalo.",
   "mp.joinError.hostMoved": "Ubungekho, ke omnye umdlali uqhuba umdlalo ngoku.",
+  "mp.joinError.ended": "Lo mdlalo uphelile.",
   "mp.joinError.otherProject": "Loo khowudi yeyeprojekthi eyahlukileyo.",
   "mp.joinError.other": "Ayikwazanga ukufikelela kwiseva yomdlalo. Zama kwakhona.",
   "mp.iAmHost": "Ndim umamkeli?",

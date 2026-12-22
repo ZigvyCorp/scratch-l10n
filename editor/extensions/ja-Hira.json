@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "くらすのきょうしだけがぱーてぃーをかいしできます。",
   "mp.joinError.removed": "ほすとがあなたをこのげーむからさくじょしました。",
   "mp.joinError.hostMoved": "あなたははなれていたため、げんざいべつのぷれいやーがげーむをじっこうしています。",
+  "mp.joinError.ended": "このげーむはおわりました。",
   "mp.joinError.otherProject": "そのこーどはべつのぷろじぇくとようです。",
   "mp.joinError.other": "げーむさーばーにあくせすできませんでした。もういちどやりなおしてください。",
   "mp.iAmHost": "わたしがほすとですか？",

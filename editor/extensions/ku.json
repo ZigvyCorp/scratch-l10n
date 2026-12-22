@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Tenê mamosteyê polê dikare ji bo wê partiyek dest pê bike.",
   "mp.joinError.removed": "Mêvandar hûn ji vê lîstikê derxistin.",
   "mp.joinError.hostMoved": "Hûn dûr bûn, ji ber vê yekê lîstikvanek din niha lîstikê dimeşîne.",
+  "mp.joinError.ended": "Ev lîstik qediya.",
   "mp.joinError.otherProject": "Ew kod ji bo projeyek cûda ye.",
   "mp.joinError.other": "Nekarî bigihîje servera lîstikê. Dubare bixebitin.",
   "mp.iAmHost": "Ez hoste me?",

@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Només el professor de la classe pot començar una festa per això.",
   "mp.joinError.removed": "L'amfitrió t'ha eliminat d'aquest joc.",
   "mp.joinError.hostMoved": "Estàs fora, així que un altre jugador està executant el joc ara.",
+  "mp.joinError.ended": "Aquest joc ha acabat.",
   "mp.joinError.otherProject": "Aquest codi és per a un projecte diferent.",
   "mp.joinError.other": "No s'ha pogut accedir al servidor del joc. Torna-ho a provar.",
   "mp.iAmHost": "Sóc l'amfitrió?",
