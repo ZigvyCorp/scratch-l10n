@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Dim ond athro'r dosbarth all ddechrau parti ar ei gyfer.",
   "mp.joinError.removed": "Fe wnaeth y gwesteiwr eich tynnu o'r gêm hon.",
   "mp.joinError.hostMoved": "Roeddech chi i ffwrdd, felly mae chwaraewr arall yn rhedeg y gêm nawr.",
+  "mp.joinError.ended": "Mae'r gêm hon wedi dod i ben.",
   "mp.joinError.otherProject": "Mae'r cod hwnnw ar gyfer prosiect gwahanol.",
   "mp.joinError.other": "Methu cyrraedd y gweinydd gêm. Ceisiwch eto.",
   "mp.iAmHost": "Fi yw'r gwesteiwr?",

@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Berre læraren til klassen kan starte eit spel for klassen.",
   "mp.joinError.removed": "Verten fjerna deg frå spelet.",
   "mp.joinError.hostMoved": "Du var borte, så ein annan spelar styrer spelet no.",
+  "mp.joinError.ended": "Dette spelet er slutt.",
   "mp.joinError.otherProject": "Den koden høyrer til eit anna prosjekt.",
   "mp.joinError.other": "Fekk ikkje kontakt med speltenaren. Prøv på nytt.",
   "mp.iAmHost": "er eg verten?",

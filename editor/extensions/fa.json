@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "فقط معلم کلاس می تواند برای آن مهمانی راه بیندازد.",
   "mp.joinError.removed": "میزبان شما را از این بازی حذف کرد.",
   "mp.joinError.hostMoved": "شما دور بودید، بنابراین بازیکن دیگری اکنون بازی را اجرا می کند.",
+  "mp.joinError.ended": "این بازی تمام شد.",
   "mp.joinError.otherProject": "آن کد برای پروژه دیگری است.",
   "mp.joinError.other": "دسترسی به سرور بازی امکان پذیر نیست. دوباره امتحان کنید.",
   "mp.iAmHost": "من میزبان هستم؟",

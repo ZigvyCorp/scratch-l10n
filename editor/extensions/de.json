@@ -1195,6 +1195,7 @@
   "mp.joinError.notClassTeacher": "Nur der Lehrer der Klasse kann eine Party dafür starten.",
   "mp.joinError.removed": "Der Gastgeber hat Sie aus diesem Spiel entfernt.",
   "mp.joinError.hostMoved": "Du warst weg, also leitet jetzt ein anderer Spieler das Spiel.",
+  "mp.joinError.ended": "Dieses Spiel ist beendet.",
   "mp.joinError.otherProject": "Dieser Code ist für ein anderes Projekt.",
   "mp.joinError.other": "Der Spieleserver konnte nicht erreicht werden. Versuchen Sie es erneut.",
   "mp.iAmHost": "Ich bin der Gastgeber?",

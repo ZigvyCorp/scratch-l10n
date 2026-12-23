@@ -1211,6 +1211,7 @@
   "mp.joinError.notClassTeacher": "只有班級老師才能舉辦聚會。",
   "mp.joinError.removed": "房主已將你移出遊戲。",
   "mp.joinError.hostMoved": "你離開時，另一位玩家已接任房主。",
+  "mp.joinError.ended": "這局遊戲已經結束。",
   "mp.joinError.otherProject": "該代碼適用於不同的項目。",
   "mp.joinError.other": "無法存取遊戲伺服器。再試一次。",
   "mp.iAmHost": "我是房主？",

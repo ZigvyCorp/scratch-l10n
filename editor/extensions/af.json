@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Net die klas se onderwyser kan 'n partytjie daarvoor begin.",
   "mp.joinError.removed": "Die gasheer het jou uit hierdie speletjie verwyder.",
   "mp.joinError.hostMoved": "Jy was weg, so 'n ander speler bestuur die speletjie nou.",
+  "mp.joinError.ended": "Hierdie speletjie is verby.",
   "mp.joinError.otherProject": "Daardie kode is vir 'n ander projek.",
   "mp.joinError.other": "Kon nie die speletjiebediener bereik nie. Probeer weer.",
   "mp.iAmHost": "Ek is die gasheer?",

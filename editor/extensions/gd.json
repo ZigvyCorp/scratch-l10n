@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Is e dìreach tidsear a’ chlas as urrainn pàrtaidh a thòiseachadh air a shon.",
   "mp.joinError.removed": "Thug an aoigh air falbh thu bhon gheama seo.",
   "mp.joinError.hostMoved": "Bha thu air falbh, agus mar sin tha cluicheadair eile a 'ruith a' gheama a-nis.",
+  "mp.joinError.ended": "Tha an geama seo seachad.",
   "mp.joinError.otherProject": "Tha an còd sin airson pròiseact eile.",
   "mp.joinError.other": "Cha b' urrainn dhuinn frithealaiche a' gheama a ruighinn. Feuch ris a-rithist.",
   "mp.iAmHost": "Is mise an aoigh?",

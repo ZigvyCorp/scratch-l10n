@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Založiť párty za to môže len triedny učiteľ.",
   "mp.joinError.removed": "Hostiteľ vás odstránil z tejto hry.",
   "mp.joinError.hostMoved": "Boli ste preč, takže hru teraz spúšťa iný hráč.",
+  "mp.joinError.ended": "Táto hra sa skončila.",
   "mp.joinError.otherProject": "Tento kód je pre iný projekt.",
   "mp.joinError.other": "Nepodarilo sa spojiť s herným serverom. Skúste to znova.",
   "mp.iAmHost": "Som hostiteľ?",

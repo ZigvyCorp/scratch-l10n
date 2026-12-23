@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Само наставник у разреду може да направи забаву за то.",
   "mp.joinError.removed": "Домаћин вас је уклонио из ове игре.",
   "mp.joinError.hostMoved": "Били сте одсутни, тако да други играч сада води игру.",
+  "mp.joinError.ended": "Ова игра је завршена.",
   "mp.joinError.otherProject": "Тај код је за други пројекат.",
   "mp.joinError.other": "Није могуће приступити серверу игре. Покушајте поново.",
   "mp.iAmHost": "Ја сам домаћин?",

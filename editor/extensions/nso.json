@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Ke morutiši wa ka phapošing feela yo a ka thomago monyanya bakeng sa yona.",
   "mp.joinError.removed": "Moamogedi wa baeti o go tlošitše papading ye.",
   "mp.joinError.hostMoved": "O be o le kgole, ka fao sebapadi se sengwe se kitima papadi bjale.",
+  "mp.joinError.ended": "Papadi ye e fedile.",
   "mp.joinError.otherProject": "Khoutu yeo ke ya projeke ye e fapanego.",
   "mp.joinError.other": "Ga se ya kgona go fihlelela seva ya papadi. Leka gape.",
   "mp.iAmHost": "Ke nna moamogedi wa baeti?",

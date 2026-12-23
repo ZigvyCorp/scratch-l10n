@@ -1226,6 +1226,7 @@
   "mp.joinError.notClassTeacher": "Seul le professeur de la classe peut organiser une fête pour cela.",
   "mp.joinError.removed": "L'hôte vous a exclu de ce jeu.",
   "mp.joinError.hostMoved": "Vous étiez absent, donc un autre joueur dirige le jeu maintenant.",
+  "mp.joinError.ended": "Cette partie est terminée.",
   "mp.joinError.otherProject": "Ce code est pour un projet différent.",
   "mp.joinError.other": "Impossible d'accéder au serveur de jeu. Essayer à nouveau.",
   "mp.iAmHost": "Je suis l'hôte ?",

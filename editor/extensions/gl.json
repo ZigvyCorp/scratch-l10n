@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Só o profesor da clase pode iniciar unha festa para iso.",
   "mp.joinError.removed": "O anfitrión eliminoute deste xogo.",
   "mp.joinError.hostMoved": "Estiveches fóra, polo que outro xogador está a executar o xogo agora.",
+  "mp.joinError.ended": "Este xogo rematou.",
   "mp.joinError.otherProject": "Ese código é para un proxecto diferente.",
   "mp.joinError.other": "Non se puido acceder ao servidor do xogo. Téntao de novo.",
   "mp.iAmHost": "Son o anfitrión?",

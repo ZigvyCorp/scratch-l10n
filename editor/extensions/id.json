@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Hanya guru kelas yang dapat memulai pesta untuk itu.",
   "mp.joinError.removed": "Tuan rumah mengeluarkan Anda dari game ini.",
   "mp.joinError.hostMoved": "Anda sedang pergi, jadi pemain lain sedang menjalankan permainan sekarang.",
+  "mp.joinError.ended": "Game ini sudah berakhir.",
   "mp.joinError.otherProject": "Kode itu untuk proyek lain.",
   "mp.joinError.other": "Tidak dapat menjangkau server game. Coba lagi.",
   "mp.iAmHost": "Saya tuan rumahnya?",

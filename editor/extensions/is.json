@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Aðeins kennari bekkjarins getur stofnað veislu fyrir það.",
   "mp.joinError.removed": "Gestgjafinn fjarlægði þig úr þessum leik.",
   "mp.joinError.hostMoved": "Þú varst í burtu, svo annar leikmaður er að keyra leikinn núna.",
+  "mp.joinError.ended": "Þessum leik er lokið.",
   "mp.joinError.otherProject": "Sá kóði er fyrir annað verkefni.",
   "mp.joinError.other": "Ekki tókst að ná í leikjaþjóninn. Reyndu aftur.",
   "mp.iAmHost": "Ég er gestgjafinn?",

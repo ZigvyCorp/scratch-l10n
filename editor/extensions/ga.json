@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Ní féidir ach le múinteoir an ranga cóisir a thosú dó.",
   "mp.joinError.removed": "Bhain an t-óstach as an gcluiche seo tú.",
   "mp.joinError.hostMoved": "Bhí tú as baile, mar sin tá imreoir eile ag rith an chluiche anois.",
+  "mp.joinError.ended": "Tá an cluiche seo thart.",
   "mp.joinError.otherProject": "Tá an cód sin le haghaidh tionscadal difriúil.",
   "mp.joinError.other": "Níorbh fhéidir an freastalaí cluiche a bhaint amach. Bain triail eile as.",
   "mp.iAmHost": "Is mise an t-óstach?",

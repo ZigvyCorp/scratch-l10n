@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Buning uchun bayramni faqat sinf o'qituvchisi boshlashi mumkin.",
   "mp.joinError.removed": "Mezbon sizni bu oʻyindan olib tashladi.",
   "mp.joinError.hostMoved": "Siz uzoqda bo'ldingiz, shuning uchun endi boshqa o'yinchi o'yinni boshqarmoqda.",
+  "mp.joinError.ended": "Bu oʻyin tugadi.",
   "mp.joinError.otherProject": "Bu kod boshqa loyiha uchun.",
   "mp.joinError.other": "Oʻyin serveriga ulanib boʻlmadi. Qayta urinib ko'ring.",
   "mp.iAmHost": "Men mezbonman?",

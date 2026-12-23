@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "มีเพียงครูประจำชั้นเท่านั้นที่สามารถเริ่มปาร์ตี้ได้",
   "mp.joinError.removed": "โฮสต์ลบคุณออกจากเกมนี้",
   "mp.joinError.hostMoved": "คุณไม่อยู่ ขณะนี้มีผู้เล่นคนอื่นกำลังเล่นเกมอยู่",
+  "mp.joinError.ended": "เกมนี้จบแล้ว",
   "mp.joinError.otherProject": "รหัสนั้นใช้สำหรับโครงการอื่น",
   "mp.joinError.other": "ไม่สามารถเข้าถึงเซิร์ฟเวอร์เกมได้ ลองอีกครั้ง",
   "mp.iAmHost": "ฉันเป็นเจ้าภาพเหรอ?",

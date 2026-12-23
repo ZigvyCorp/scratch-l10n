@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Ikasgelako irakasleak bakarrik hasi ahal izango du festa bat.",
   "mp.joinError.removed": "Ostalariak joko honetatik kendu zaitu.",
   "mp.joinError.hostMoved": "Kanpoan zinen, beraz, beste jokalari bat ari da jokoa egiten orain.",
+  "mp.joinError.ended": "Joko hau amaitu da.",
   "mp.joinError.otherProject": "Kode hori beste proiektu baterako da.",
   "mp.joinError.other": "Ezin izan da joko zerbitzarira iritsi. Saiatu berriro.",
   "mp.iAmHost": "Ni naiz anfitrioia?",

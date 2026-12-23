@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Vain luokan opettaja voi aloittaa pelin luokalleen.",
   "mp.joinError.removed": "Isäntä poisti sinut tästä pelistä.",
   "mp.joinError.hostMoved": "Olit poissa, joten toinen pelaaja toimii nyt pelin vetäjänä.",
+  "mp.joinError.ended": "Tämä peli on päättynyt.",
   "mp.joinError.otherProject": "Tämä koodi on eri projektille.",
   "mp.joinError.other": "Pelipalvelimelle ei saatu yhteyttä. Yritä uudelleen.",
   "mp.iAmHost": "olenko pelin vetäjä?",

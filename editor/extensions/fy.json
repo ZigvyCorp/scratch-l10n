@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Allinnich de learaar fan de klasse kin der in feestje foar begjinne.",
   "mp.joinError.removed": "De host hat jo út dit spul helle.",
   "mp.joinError.hostMoved": "Jo wiene fuort, dus in oare spiler rint it spul no.",
+  "mp.joinError.ended": "Dit spul is ôfrûn.",
   "mp.joinError.otherProject": "Dy koade is foar in oar projekt.",
   "mp.joinError.other": "Koe de spieltsjinner net berikke. Besykje opnij.",
   "mp.iAmHost": "Ik bin de gasthear?",

@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "רק מחנכת הכיתה יכולה לפתוח עבורה מסיבה.",
   "mp.joinError.removed": "המארח הסיר אותך מהמשחק הזה.",
   "mp.joinError.hostMoved": "היית רחוק, אז שחקן אחר מנהל את המשחק עכשיו.",
+  "mp.joinError.ended": "המשחק הזה הסתיים.",
   "mp.joinError.otherProject": "הקוד הזה מיועד לפרויקט אחר.",
   "mp.joinError.other": "לא ניתן היה להגיע לשרת המשחק. נסה שוב.",
   "mp.iAmHost": "אני המארח?",

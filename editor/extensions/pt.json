@@ -1195,6 +1195,7 @@
   "mp.joinError.notClassTeacher": "Somente o professor da turma pode organizar uma festa para isso.",
   "mp.joinError.removed": "O anfitrião removeu você deste jogo.",
   "mp.joinError.hostMoved": "Você estava ausente, então outro jogador está comandando o jogo agora.",
+  "mp.joinError.ended": "Este jogo terminou.",
   "mp.joinError.otherProject": "Esse código é para um projeto diferente.",
   "mp.joinError.other": "Não foi possível acessar o servidor do jogo. Tente novamente.",
   "mp.iAmHost": "Eu sou o anfitrião?",

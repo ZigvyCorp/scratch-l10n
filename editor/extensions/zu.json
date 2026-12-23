@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Uthisha wekilasi kuphela ongakwazi ukuliqalela iphathi.",
   "mp.joinError.removed": "Umsingathi ukususile kule geyimu.",
   "mp.joinError.hostMoved": "Ubungekho, ngakho omunye umdlali ugijima igeyimu manje.",
+  "mp.joinError.ended": "Lo mdlalo usuphelile.",
   "mp.joinError.otherProject": "Leyo khodi ingeyephrojekthi ehlukile.",
   "mp.joinError.other": "Ayikwazanga ukufinyelela iseva yegeyimu. Zama futhi.",
   "mp.iAmHost": "Ngingumsingathi?",

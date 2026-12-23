@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Večírek za něj může založit pouze třídní učitel.",
   "mp.joinError.removed": "Hostitel vás odstranil z této hry.",
   "mp.joinError.hostMoved": "Byli jste pryč, takže hru nyní provozuje jiný hráč.",
+  "mp.joinError.ended": "Tato hra skončila.",
   "mp.joinError.otherProject": "Tento kód je pro jiný projekt.",
   "mp.joinError.other": "Nelze se spojit s herním serverem. Zkuste to znovu.",
   "mp.iAmHost": "Jsem hostitel?",

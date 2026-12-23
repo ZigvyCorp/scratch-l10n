@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Alleen de leraar van de klas kan er een feestje voor starten.",
   "mp.joinError.removed": "De host heeft je uit deze game verwijderd.",
   "mp.joinError.hostMoved": "Je was weg, dus een andere speler voert het spel nu uit.",
+  "mp.joinError.ended": "Dit spel is afgelopen.",
   "mp.joinError.otherProject": "Die code is voor een ander project.",
   "mp.joinError.other": "Kan de gameserver niet bereiken. Probeer het opnieuw.",
   "mp.iAmHost": "Ik ben de gastheer?",

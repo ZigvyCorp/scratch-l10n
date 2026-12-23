@@ -242,6 +242,7 @@
   "mp.joinError.notClassTeacher": "Samo učitelj razreda lahko začne zabavo za to.",
   "mp.joinError.removed": "Gostitelj vas je odstranil iz te igre.",
   "mp.joinError.hostMoved": "Bili ste odsotni, zato igro zdaj vodi drug igralec.",
+  "mp.joinError.ended": "Ta igra se je končala.",
   "mp.joinError.otherProject": "Ta koda je za drug projekt.",
   "mp.joinError.other": "Strežnika igre ni bilo mogoče doseči. poskusi ponovno",
   "mp.iAmHost": "sem gostitelj?",

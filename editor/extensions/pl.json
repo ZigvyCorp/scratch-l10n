@@ -1200,6 +1200,7 @@
   "mp.joinError.notClassTeacher": "Imprezę może rozpocząć tylko nauczyciel danej klasy.",
   "mp.joinError.removed": "Gospodarz usunął Cię z tej gry.",
   "mp.joinError.hostMoved": "Nie było Cię, więc grę prowadzi teraz inny gracz.",
+  "mp.joinError.ended": "Ta gra się zakończyła.",
   "mp.joinError.otherProject": "Ten kod dotyczy innego projektu.",
   "mp.joinError.other": "Nie udało się połączyć z serwerem gry. Spróbuj ponownie.",
   "mp.iAmHost": "Jestem gospodarzem?",
