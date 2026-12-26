@@ -91,9 +91,12 @@ blockTransList.forEach((component) => {
 
 const body = { translations: result };
 
+// The gateway takes these texts from an admin only: BLOCK_INDEX_TOKEN is the access token of one.
+const token = process.env.BLOCK_INDEX_TOKEN;
+
 axios
-  .post(process.env.ENDPOINT, body)
+  .post(process.env.ENDPOINT, body, token ? { headers: { Authorization: `Bearer ${token}` } } : {})
   .then(() => console.log("✨✨✨ Complete translate indexing..!!!"))
   .catch((err) =>
-    console.log("Something went wrong while index translate", err)
+    console.log(`Block search was not indexed: ${(err.response && err.response.status) || err.message}${token ? "" : " (BLOCK_INDEX_TOKEN is not set)"}`)
   );
