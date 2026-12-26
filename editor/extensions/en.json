@@ -1109,7 +1109,7 @@
   "widget.appendChatMessage": "append to chat [NAME] message [MSG] as [ROLE] icon [ICON] align [ALIGN] text size [SIZE] color [TEXTCOLOR] background [BGCOLOR]",
   "widget.updateLastChatMessage": "update last chat message to [NEWMSG] for chat [NAME]",
   "widget.disableWidget": "[DISABLE] widget [NAME]",
-  "widget.disable": "Disbale",
+  "widget.disable": "Disable",
   "widget.enable": "Enable",
   "widget.chat.robot": "ROBOT",
   "widget.chat.user": "USER",

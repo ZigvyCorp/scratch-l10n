@@ -1043,7 +1043,7 @@
   "widget.createChatWindow": "add chat window x [X] y [Y] width [WIDTH] height [HEIGHT] input rows [ROWS] background [COLOR] border [BCOLOR] name [NAME]",
   "widget.currentVideoTime": "current video time for [NAME]",
   "widget.deleteCostume": "delete costume [COSTUME]",
-  "widget.disable": "Disbale",
+  "widget.disable": "Disable",
   "widget.disableWidget": "[DISABLE] widget [NAME]",
   "widget.drawChartUsingCategory": "draw pie chart using category [CATEGORY] and value [VALUE] from table [TABLE] x [X] y [Y] width [WIDTH] height [HEIGHT] as [NAME]",
   "widget.drawChartUsingColumn": "draw [CHARTTYPE] chart using columns [COLUMNS] from table [TABLE] x [X] y [Y] width [WIDTH] height [HEIGHT] as [NAME]",
