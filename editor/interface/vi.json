@@ -1018,5 +1018,6 @@
     "gui.multiplayerLobby.solo": "Luyện tập",
     "gui.alerts.assetRejectedError": "Đã lưu dự án, trừ hình này. Có thể hình không qua được bước kiểm tra nội dung. Phiên bản đã lưu gần nhất được giữ lại cho đến khi bạn sửa hoặc thay hình.",
     "gui.remote.notice.mediaLost": "\"{name}\" không còn được lưu và không thể tải. Vui lòng thêm lại.",
-    "gui.remote.notice.editSkipped": "Một thay đổi chung không áp dụng được nên đã được bỏ qua. Tất cả thay đổi khác đều có ở đây."
+    "gui.remote.notice.editSkipped": "Một thay đổi chung không áp dụng được nên đã được bỏ qua. Tất cả thay đổi khác đều có ở đây.",
+    "gui.remote.notice.pictureTakenBack": "\"{name}\" không qua được bước kiểm tra nội dung nên phiên bản đã lưu gần nhất được khôi phục."
 }

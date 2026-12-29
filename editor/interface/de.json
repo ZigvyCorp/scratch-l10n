@@ -1021,5 +1021,6 @@
     "gui.multiplayerLobby.solo": "Training",
     "gui.alerts.assetRejectedError": "Projekt gespeichert, nur dieses Bild nicht. Vielleicht hat es die Inhaltsprüfung nicht bestanden. Die zuletzt gespeicherte Version bleibt, bis du das Bild änderst oder ersetzt.",
     "gui.remote.notice.mediaLost": "„{name}“ ist nicht mehr gespeichert und konnte nicht geladen werden. Bitte füge es noch einmal hinzu.",
-    "gui.remote.notice.editSkipped": "Eine gemeinsame Änderung konnte nicht übernommen werden und wurde ausgelassen. Alle anderen Änderungen sind da."
+    "gui.remote.notice.editSkipped": "Eine gemeinsame Änderung konnte nicht übernommen werden und wurde ausgelassen. Alle anderen Änderungen sind da.",
+    "gui.remote.notice.pictureTakenBack": "„{name}“ hat die Inhaltsprüfung nicht bestanden. Deshalb ist die zuletzt gespeicherte Version wieder da."
 }

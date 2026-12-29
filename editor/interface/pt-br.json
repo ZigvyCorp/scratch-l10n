@@ -956,5 +956,6 @@
     "gui.multiplayerLobby.solo": "Treino",
     "gui.alerts.assetRejectedError": "Projeto salvo, exceto esta imagem. Ela pode não ter passado na verificação de conteúdo. A última versão salva fica no lugar até você alterá-la ou substituí-la.",
     "gui.remote.notice.mediaLost": "\"{name}\" não está mais salvo e não pôde ser carregado. Adicione-o novamente.",
-    "gui.remote.notice.editSkipped": "Uma alteração compartilhada não pôde ser aplicada e foi deixada de fora. Todas as outras alterações estão aqui."
+    "gui.remote.notice.editSkipped": "Uma alteração compartilhada não pôde ser aplicada e foi deixada de fora. Todas as outras alterações estão aqui.",
+    "gui.remote.notice.pictureTakenBack": "\"{name}\" não passou na verificação de conteúdo, por isso a última versão salva voltou."
 }
