@@ -1021,5 +1021,8 @@
     "gui.multiplayerLobby.reconnecting": "Reconectando…",
     "gui.multiplayerLobby.disconnected": "desconectado",
     "gui.multiplayerLobby.hostAway": "Esperando a que el anfitrión vuelva a conectarse…",
-    "gui.multiplayerLobby.solo": "Práctica"
+    "gui.multiplayerLobby.solo": "Práctica",
+    "gui.alerts.assetRejectedError": "Proyecto guardado, excepto esta imagen. Puede que no haya pasado la revisión de contenido. Se conserva su última versión guardada hasta que la cambies o la reemplaces.",
+    "gui.remote.notice.mediaLost": "«{name}» ya no está guardado y no se pudo cargar. Vuelve a añadirlo.",
+    "gui.remote.notice.editSkipped": "Un cambio compartido no se pudo aplicar y se omitió. Todos los demás cambios están aquí."
 }

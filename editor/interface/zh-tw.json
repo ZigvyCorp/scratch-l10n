@@ -995,5 +995,8 @@
     "gui.multiplayerLobby.reconnecting": "正在重新連接...",
     "gui.multiplayerLobby.disconnected": "已斷開連接",
     "gui.multiplayerLobby.hostAway": "等待房主重新連線…",
-    "gui.multiplayerLobby.solo": "練習"
+    "gui.multiplayerLobby.solo": "練習",
+    "gui.alerts.assetRejectedError": "專案已儲存，但這張圖片沒有儲存，可能是沒有通過內容檢查。在你修改或更換它之前，會保留上次儲存的圖片。",
+    "gui.remote.notice.mediaLost": "「{name}」已不在儲存空間中，無法載入。請重新加入。",
+    "gui.remote.notice.editSkipped": "有一處共同編輯的更動無法套用，已略過。其他更動都在。"
 }

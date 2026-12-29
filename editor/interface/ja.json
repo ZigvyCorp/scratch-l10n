@@ -1018,5 +1018,8 @@
     "gui.multiplayerLobby.reconnecting": "再接続中…",
     "gui.multiplayerLobby.disconnected": "切断されました",
     "gui.multiplayerLobby.hostAway": "ホストの再接続を待っています…",
-    "gui.multiplayerLobby.solo": "練習"
+    "gui.multiplayerLobby.solo": "練習",
+    "gui.alerts.assetRejectedError": "プロジェクトは保存されましたが、この画像は保存されていません。内容チェックを通らなかった可能性があります。変更するか置きかえるまで、最後に保存した画像が使われます。",
+    "gui.remote.notice.mediaLost": "「{name}」は保存されていないため、読み込めませんでした。もう一度追加してください。",
+    "gui.remote.notice.editSkipped": "共同編集の変更が1つ適用できなかったため、省かれました。ほかの変更はすべて入っています。"
 }

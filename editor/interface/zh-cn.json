@@ -1040,5 +1040,8 @@
     "gui.multiplayerLobby.reconnecting": "正在重新连接...",
     "gui.multiplayerLobby.disconnected": "已断开连接",
     "gui.multiplayerLobby.hostAway": "等待房主重新连接…",
-    "gui.multiplayerLobby.solo": "练习"
+    "gui.multiplayerLobby.solo": "练习",
+    "gui.alerts.assetRejectedError": "项目已保存，但这张图片没有保存，可能是没有通过内容检查。在你修改或更换它之前，会保留上次保存的图片。",
+    "gui.remote.notice.mediaLost": "“{name}”已不在存储中，无法加载。请重新添加。",
+    "gui.remote.notice.editSkipped": "有一处共同编辑的改动无法应用，已跳过。其他改动都在。"
 }
