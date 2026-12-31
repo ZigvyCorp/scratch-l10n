@@ -400,7 +400,7 @@
     "gui.alerts.savingError": "項目無法儲存。",
     "gui.alerts.savesuccess": "項目儲存成功。",
     "gui.alerts.saving": "正在儲存項目…",
-    "gui.alerts.cloudInfo": "注意，雲變數目前只支持數字，不能存取文字等其它符號。{learnMoreLink}",
+    "gui.alerts.cloudInfo": "雲端變數可儲存數字和短文。請先登入，才能更新共享專案的雲端資料。{learnMoreLink}",
     "gui.alerts.cloudInfoLearnMore": "進一步瞭解",
     "gui.alerts.importing": "正在匯入…",
     "gui.defaultProject.meow": "Meow",
