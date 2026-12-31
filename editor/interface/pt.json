@@ -1085,5 +1085,9 @@
     "gui.multiplayerLobby.reconnecting": "Reconectando…",
     "gui.multiplayerLobby.disconnected": "Desconectado",
     "gui.multiplayerLobby.hostAway": "A aguardar que o anfitrião volte a ligar-se…",
-    "gui.multiplayerLobby.solo": "Treino"
+    "gui.multiplayerLobby.solo": "Treino",
+    "gui.alerts.assetRejectedError": "Projeto guardado, exceto esta imagem. Pode não ter passado na verificação de conteúdo. A última versão guardada mantém-se até a alterares ou substituíres.",
+    "gui.remote.notice.mediaLost": "\"{name}\" já não está guardado e não foi possível carregá-lo. Adiciona-o novamente.",
+    "gui.remote.notice.editSkipped": "Uma alteração partilhada não pôde ser aplicada e foi deixada de fora. Todas as outras alterações estão aqui.",
+    "gui.remote.notice.pictureTakenBack": "\"{name}\" não passou na verificação de conteúdo, por isso voltou a última versão guardada."
 }

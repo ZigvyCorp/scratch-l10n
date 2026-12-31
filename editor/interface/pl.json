@@ -1015,5 +1015,9 @@
     "gui.multiplayerLobby.reconnecting": "Ponowne łączenie…",
     "gui.multiplayerLobby.disconnected": "Rozłączony",
     "gui.multiplayerLobby.hostAway": "Czekanie na powrót gospodarza…",
-    "gui.multiplayerLobby.solo": "Trening"
+    "gui.multiplayerLobby.solo": "Trening",
+    "gui.alerts.assetRejectedError": "Projekt zapisano, z wyjątkiem tego obrazka. Mógł nie przejść kontroli treści. Jego ostatnia zapisana wersja pozostanie, dopóki go nie zmienisz lub nie zastąpisz.",
+    "gui.remote.notice.mediaLost": "„{name}” nie jest już zapisane i nie można tego wczytać. Dodaj to jeszcze raz.",
+    "gui.remote.notice.editSkipped": "Jednej wspólnej zmiany nie dało się wprowadzić, więc została pominięta. Wszystkie inne zmiany są na miejscu.",
+    "gui.remote.notice.pictureTakenBack": "„{name}” nie przeszło kontroli treści, więc wróciła ostatnia zapisana wersja."
 }

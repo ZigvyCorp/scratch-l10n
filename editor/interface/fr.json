@@ -1022,5 +1022,9 @@
     "gui.multiplayerLobby.reconnecting": "Reconnexion…",
     "gui.multiplayerLobby.disconnected": "Déconnecté",
     "gui.multiplayerLobby.hostAway": "En attendant la reconnexion de l’hôte…",
-    "gui.multiplayerLobby.solo": "Entraînement"
+    "gui.multiplayerLobby.solo": "Entraînement",
+    "gui.alerts.assetRejectedError": "Projet enregistré, sauf cette image. Elle n’a peut-être pas passé la vérification du contenu. Sa dernière version enregistrée est conservée jusqu’à ce que tu la modifies ou la remplaces.",
+    "gui.remote.notice.mediaLost": "« {name} » n’est plus enregistré et n’a pas pu être chargé. Ajoute-le de nouveau.",
+    "gui.remote.notice.editSkipped": "Une modification partagée n’a pas pu être appliquée et a été laissée de côté. Toutes les autres sont là.",
+    "gui.remote.notice.pictureTakenBack": "« {name} » n’a pas passé la vérification du contenu : sa dernière version enregistrée est de retour."
 }
